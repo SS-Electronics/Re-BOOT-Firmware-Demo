@@ -1,0 +1,2 @@
+../Re-BOOT-Firmware/driver/drv_delay.c:58:6:bl_delay_driver_register	1
+../Re-BOOT-Firmware/driver/drv_delay.c:76:6:delay_ms	2

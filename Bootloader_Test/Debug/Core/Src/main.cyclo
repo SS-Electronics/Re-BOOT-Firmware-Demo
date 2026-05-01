@@ -1,0 +1,15 @@
+../Core/Src/main.c:98:5:main	1
+../Core/Src/main.c:150:6:SystemClock_Config	3
+../Core/Src/main.c:192:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:225:13:MX_GPIO_Init	1
+../Core/Src/main.c:240:6:mcu_uart_init	1
+../Core/Src/main.c:246:6:mcu_uart_close	1
+../Core/Src/main.c:252:9:mcu_uart_tx	2
+../Core/Src/main.c:262:9:mcu_uart_rx	2
+../Core/Src/main.c:272:6:HAL_UART_RxCpltCallback	1
+../Core/Src/main.c:299:16:addr_to_sector	9
+../Core/Src/main.c:337:16:mcu_flash_erase	4
+../Core/Src/main.c:391:16:mcu_flash_write	8
+../Core/Src/main.c:462:16:mcu_flash_read	2
+../Core/Src/main.c:501:13:mcu_jump_to_application	2
+../Core/Src/main.c:547:6:Error_Handler	1

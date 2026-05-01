@@ -1,0 +1,8 @@
+../Re-BOOT-Firmware/driver/drv_uart.c:52:6:bl_uart_driver_register	1
+../Re-BOOT-Firmware/driver/drv_uart.c:61:9:uart_init	3
+../Re-BOOT-Firmware/driver/drv_uart.c:77:6:uart_close	3
+../Re-BOOT-Firmware/driver/drv_uart.c:85:6:uart_flush	2
+../Re-BOOT-Firmware/driver/drv_uart.c:98:5:uart_transmit	3
+../Re-BOOT-Firmware/driver/drv_uart.c:112:5:uart_receive	8
+../Re-BOOT-Firmware/driver/drv_uart.c:158:6:drv_cb_uart_rx_byte	2
+../Re-BOOT-Firmware/driver/drv_uart.c:174:10:drv_cb_uart_bytes_available	2

@@ -1,0 +1,4 @@
+../Re-BOOT-Firmware/driver/drv_flash.c:77:6:bl_flash_driver_register	1
+../Re-BOOT-Firmware/driver/drv_flash.c:104:9:flash_erase	3
+../Re-BOOT-Firmware/driver/drv_flash.c:131:9:flash_write	5
+../Re-BOOT-Firmware/driver/drv_flash.c:160:9:flash_read	5

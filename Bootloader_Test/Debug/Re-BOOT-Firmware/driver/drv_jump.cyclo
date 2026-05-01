@@ -1,0 +1,2 @@
+../Re-BOOT-Firmware/driver/drv_jump.c:58:6:bl_jump_driver_register	1
+../Re-BOOT-Firmware/driver/drv_jump.c:78:6:bl_app_jump	2

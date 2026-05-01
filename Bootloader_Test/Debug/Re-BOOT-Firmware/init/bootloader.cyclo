@@ -1,0 +1,8 @@
+../Re-BOOT-Firmware/init/bootloader.c:158:17:crc32_compute	4
+../Re-BOOT-Firmware/init/bootloader.c:188:13:reset_sector_state	1
+../Re-BOOT-Firmware/init/bootloader.c:212:13:handle_reset_req	1
+../Re-BOOT-Firmware/init/bootloader.c:258:13:handle_pipeline_data	4
+../Re-BOOT-Firmware/init/bootloader.c:326:13:handle_pipeline_verify	4
+../Re-BOOT-Firmware/init/bootloader.c:405:13:handle_start_app	1
+../Re-BOOT-Firmware/init/bootloader.c:445:13:process_command	5
+../Re-BOOT-Firmware/init/bootloader.c:531:6:bootloader_exe	6
